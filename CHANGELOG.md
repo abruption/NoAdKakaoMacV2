@@ -1,5 +1,13 @@
 # 변경 내역
 
+## 0.1.6 진단 개선
+
+- 준비 단계의 앱 확인 실패 범주 세분화
+- 안전하게 관측 가능한 카카오톡 버전·빌드 기록 및 신고 JSON 스키마 3 지원
+- 앱 빌드 13, 배포 파일 `NoAdKakaoMacV2-0.1.6-universal.dmg`
+
+[0.1.6 릴리즈 노트](https://github.com/abruption/NoAdKakaoMacV2/releases/tag/v0.1.6)
+
 ## 0.1.5 유지보수 업데이트
 
 - 준비 중 종료 요청에 따른 정상 취소와 설치 실패 구분
